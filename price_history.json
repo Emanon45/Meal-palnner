@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "windowWeeks": 52,
-  "updatedAt": "2026-11-26T21:59:56Z",
+  "updatedAt": "2026-12-04T08:12:35Z",
   "byPostalCode": {
     "H1W": {
       "pork_shoulder": [
@@ -55,6 +55,20 @@
           "cadPer100g": 1.6513,
           "itemName": "POITRINES DE POULET FRAIS DÉSOSSÉES | FRESH BONELESS CHICKEN BREASTS, ECONO PACK",
           "subcategory": "chicken"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 1.0979,
+          "itemName": "POITRINES DE POULET",
+          "subcategory": "chicken"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 1.982,
+          "itemName": "poitrines de poulet frais Exceldor | désossées, sans peau, format écono",
+          "subcategory": "chicken"
         }
       ],
       "tuna_water": [
@@ -99,6 +113,13 @@
           "cadPer100g": 0.9941,
           "itemName": "thon pâle listao Clover Leaf | Clover Leaf skipjack light tuna",
           "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.9941,
+          "itemName": "thon pâle Clover Leaf | Clover Leaf tuna",
+          "subcategory": "canned_fish"
         }
       ],
       "rice_dry": [
@@ -128,6 +149,13 @@
           "store": "Super C",
           "cadPer100g": 0.1998,
           "itemName": "riz jasmin Lucky Koi | Lucky Koi jasmine rice",
+          "subcategory": "rice"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.4608,
+          "itemName": "riz instantané Minute Rice | Minute Rice instant rice",
           "subcategory": "rice"
         }
       ],
@@ -182,6 +210,20 @@
           "cadPer100g": 0.3317,
           "itemName": "MINI CONCOMBRES DÉLICES DU MARCHÉ, 6 UN.",
           "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.5371,
+          "itemName": "ENGLISH CUCUMBERS | ENGLISH CUCUMBERS",
+          "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.3571,
+          "itemName": "concombre anglais sans pépins | seedless english cucumbers",
+          "subcategory": "cucumbers"
         }
       ],
       "pico": [
@@ -226,6 +268,20 @@
           "cadPer100g": 0.4145,
           "itemName": "TOMATES ROUGES DE SERRE | GREENHOUSE TOMATOES",
           "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.4145,
+          "itemName": "TOMATES SUR VIGNE",
+          "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.6592,
+          "itemName": "tomates rouges de serre | hothouse red tomatoes",
+          "subcategory": "tomatoes"
         }
       ],
       "carrots": [
@@ -263,6 +319,20 @@
           "cadPer100g": 0.2205,
           "itemName": "CAROTTES OU OIGNONS JAUNES DÉLICES DU MARCHÉ, SAC DE 3 LB",
           "subcategory": "carrots"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.1822,
+          "itemName": "CAROTTES OU OIGNONS JAUNES DÉLICES DU MARCHÉ, sac de 3 lb",
+          "subcategory": "carrots"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.2197,
+          "itemName": "carottes ou oignons jaunes | carrots or yellow onions",
+          "subcategory": "carrots"
         }
       ],
       "white_beans_cnd": [
@@ -292,6 +362,13 @@
           "store": "Super C",
           "cadPer100g": 0.3086,
           "itemName": "LÉGUMINEUSES PRIMO | PRIMO LEGUMES",
+          "subcategory": "white_beans"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.2598,
+          "itemName": "légumineuses Cedar | Cedar legumes",
           "subcategory": "white_beans"
         }
       ],
@@ -323,6 +400,20 @@
           "cadPer100g": 0.294,
           "itemName": "porc haché extra-maigre | extra lean ground pork",
           "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.657,
+          "itemName": "CÔTELETTES DE PORC",
+          "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 1.3206,
+          "itemName": "filets de porc frais | fresh pork tenderloins",
+          "subcategory": "pork"
         }
       ],
       "potatoes_raw": [
@@ -353,6 +444,20 @@
           "cadPer100g": 0.088,
           "itemName": "pommes de terre Russet | Russet potatoes",
           "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.2152,
+          "itemName": "RUTABAGAS, SAC DE 5 LB OU POMMES DE TERRE RUSSET DÉLICES DU MARCHÉ, SAC DE 10 LB | RUTABAGAS OR RUSSET POTATOES",
+          "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.088,
+          "itemName": "pommes de terre Russet | Russet potatoes",
+          "subcategory": "potatoes"
         }
       ],
       "diced_tomatoes": [
@@ -369,6 +474,13 @@
           "cadPer100g": 0.2198,
           "itemName": "tomates en dés Selection",
           "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.2362,
+          "itemName": "TOMATES AYLMER 540/796 ML OU EN DÉS ROTEL 284 ML OU FLOCONS MAPLE LEAF 156 G",
+          "subcategory": "tomatoes"
         }
       ],
       "egg_whites": [
@@ -377,6 +489,13 @@
           "store": "Maxi",
           "cadPer100g": 0.8,
           "itemName": "BLANCS D'OEUFS PC MD MENU BLEU, 1 KG",
+          "subcategory": "eggs"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 0.749,
+          "itemName": "blancs d'oeufs liquides Mieux-être Naturalia | Life Smart Naturalia liquid egg whites",
           "subcategory": "eggs"
         }
       ],
@@ -387,6 +506,29 @@
           "cadPer100g": 0.5833,
           "itemName": "oeufs blancs Selection | Selection white eggs",
           "subcategory": "eggs"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.6533,
+          "itemName": "GROS OEUFS LOVO OU PRESTIGE, 18 un.",
+          "subcategory": "eggs"
+        }
+      ],
+      "sardines_water": [
+        {
+          "observedAt": "2026-12-04",
+          "store": "Maxi",
+          "cadPer100g": 0.8323,
+          "itemName": "SARDINES OU MAQUEREAU EN SAUCE TOMATE GRACE | SARDINES OR MACKEREL IN TOMATO SAUCE, 155 g",
+          "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-04",
+          "store": "Super C",
+          "cadPer100g": 1.575,
+          "itemName": "sardines Cedar, Phoenicia | Cedar, Phoenicia sardines",
+          "subcategory": "canned_fish"
         }
       ]
     }
