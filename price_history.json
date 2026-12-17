@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "windowWeeks": 52,
-  "updatedAt": "2026-12-11T06:15:42Z",
+  "updatedAt": "2026-12-17T18:07:41Z",
   "byPostalCode": {
     "H1W": {
       "pork_shoulder": [
@@ -83,6 +83,13 @@
           "cadPer100g": 1.0714,
           "itemName": "poitrines de poulet frais désossées | fresh boneless chicken breasts",
           "subcategory": "chicken"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 1.1001,
+          "itemName": "POITRINES DE POULET",
+          "subcategory": "chicken"
         }
       ],
       "tuna_water": [
@@ -148,6 +155,20 @@
           "cadPer100g": 0.9941,
           "itemName": "thon pâle Clover Leaf | Clover Leaf tuna",
           "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 1.1765,
+          "itemName": "THON CLOVER LEAF, 85-170 G OU PURÉE DE POMMES SANS NOM®, 620 ML | TUNA OR APPLE SAUCE",
+          "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.9941,
+          "itemName": "thon pâle Clover Leaf | Clover Leaf tuna",
+          "subcategory": "canned_fish"
         }
       ],
       "rice_dry": [
@@ -199,6 +220,20 @@
           "cadPer100g": 0.2861,
           "itemName": "riz basmati Phoenicia | Phoenicia basmati rice",
           "subcategory": "rice"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.1624,
+          "itemName": "RIZ THAÏ AU JASMIN JASMINE GOLD, 8 kg",
+          "subcategory": "rice"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.1998,
+          "itemName": "riz à grains longs Cedar | Cedar long grain rice",
+          "subcategory": "rice"
         }
       ],
       "cabbage": [
@@ -235,6 +270,13 @@
           "store": "Super C",
           "cadPer100g": 0.1301,
           "itemName": "CHOU VERT OU RUTABAGA | GREEN CABBAGE OR RUTABAGA",
+          "subcategory": "cabbage"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.1653,
+          "itemName": "CHOU VERT | GREEN CABBAGE",
           "subcategory": "cabbage"
         }
       ],
@@ -286,6 +328,20 @@
           "store": "Super C",
           "cadPer100g": 1.005,
           "itemName": "mini concombres | baby cucumbers",
+          "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.665,
+          "itemName": "MINI CONCOMBRES DÉLICES DU MARCHÉ | MINI CUCUMBERS, 6 un.",
+          "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.4987,
+          "itemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
           "subcategory": "cucumbers"
         }
       ],
@@ -359,6 +415,20 @@
           "cadPer100g": 0.3128,
           "itemName": "tomates Pastene | Pastene tomatoes",
           "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.8311,
+          "itemName": "TOMATES SUR VIGNE | TOMATOES ON THE VINE",
+          "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.6592,
+          "itemName": "aubergines ou tomates Heirloom | eggplants or Heirloom tomatoes",
+          "subcategory": "tomatoes"
         }
       ],
       "carrots": [
@@ -424,6 +494,20 @@
           "cadPer100g": 0.0728,
           "itemName": "carottes ou oignons jaunes | carrots or yellow onions",
           "subcategory": "carrots"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.0728,
+          "itemName": "CAROTTES OU OIGNONS JAUNES DÉLICES DU MARCHÉ | SAC DE 3 LB",
+          "subcategory": "carrots"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.4987,
+          "itemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
+          "subcategory": "carrots"
         }
       ],
       "white_beans_cnd": [
@@ -474,6 +558,13 @@
           "store": "Super C",
           "cadPer100g": 0.2598,
           "itemName": "LÉGUMINEUSES SÈCHES CEDAR | CEDAR LEGUMES",
+          "subcategory": "white_beans"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.7784,
+          "itemName": "FÈVES GERMÉES | BEAN SPROUTS, 370 g",
           "subcategory": "white_beans"
         }
       ],
@@ -533,6 +624,20 @@
           "cadPer100g": 0.8796,
           "itemName": "porc haché maigre",
           "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 1.5556,
+          "itemName": "RÔTÌ DE LONGE DE PORC ASSAISONNÉ PC | SEASONED PORK LOIN ROAST, 730/900 g",
+          "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.6592,
+          "itemName": "côtelettes de porc frais désossées | fresh boneless pork loin chops, econo pack",
+          "subcategory": "pork"
         }
       ],
       "potatoes_raw": [
@@ -591,6 +696,20 @@
           "cadPer100g": 0.088,
           "itemName": "pommes de terre Russet | Russet potatoes",
           "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.0659,
+          "itemName": "POMMES DE TERRE JAUNES DÉLICES DU MARCHÉ, sac de 10 lb",
+          "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Super C",
+          "cadPer100g": 0.088,
+          "itemName": "pommes de terre | Russet potatoes",
+          "subcategory": "potatoes"
         }
       ],
       "diced_tomatoes": [
@@ -643,6 +762,13 @@
           "store": "Super C",
           "cadPer100g": 0.749,
           "itemName": "blancs d'oeufs liquides Mieux-être Naturalia | Life Smart Naturalia liquid egg whites",
+          "subcategory": "eggs"
+        },
+        {
+          "observedAt": "2026-12-17",
+          "store": "Maxi",
+          "cadPer100g": 0.8,
+          "itemName": "BLANCS D'OEUFS PC MENU BLEU RÉFRIGÉRÉ | EGG WHITES, 1 kg",
           "subcategory": "eggs"
         }
       ],

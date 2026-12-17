@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T06:15:42Z",
+  "generatedAt": "2026-12-17T18:07:41Z",
   "source": "fallback+flipp",
   "location": {
     "postalCodeDisplay": "H1W",
@@ -11,21 +11,21 @@
   },
   "winningStore": "Super C",
   "flyerPeriod": {
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16"
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23"
   },
   "storeComparison": {
     "Maxi": {
-      "weightedScore": 0.6595,
-      "proteinScore": 0.6877,
-      "carbProduceScore": 0.607,
+      "weightedScore": 0.9263,
+      "proteinScore": 0.9424,
+      "carbProduceScore": 0.8965,
       "matchedDeals": 10
     },
     "Super C": {
-      "weightedScore": 0.6586,
-      "proteinScore": 0.6543,
-      "carbProduceScore": 0.6666,
-      "matchedDeals": 11
+      "weightedScore": 0.7575,
+      "proteinScore": 0.6365,
+      "carbProduceScore": 0.9822,
+      "matchedDeals": 8
     }
   },
   "userProfile": {
@@ -76,14 +76,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.49,
-        "cadPerPackage": 2.94,
+        "cadPer100g": 0.67,
+        "cadPerPackage": 4.02,
         "regularCadPer100g": 0.67,
         "historicalLowCadPer100g": 0.49,
-        "savingsPct": 27,
-        "radarTag": "HISTORIC LOW",
-        "flyerItemName": "OEUFS BLANCS SELECTION | SELECTION WHITE EGGS",
-        "onFlyer": true
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "egg_whites": {
@@ -132,7 +132,7 @@
         "historicalLowCadPer100g": 0.04,
         "savingsPct": 69,
         "radarTag": "HOT DEAL",
-        "flyerItemName": "pommes de terre Russet | Russet potatoes",
+        "flyerItemName": "pommes de terre | Russet potatoes",
         "onFlyer": true
       }
     },
@@ -176,13 +176,13 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.31,
-        "cadPerPackage": 1.24,
-        "regularCadPer100g": 0.96,
+        "cadPer100g": 0.66,
+        "cadPerPackage": 2.64,
+        "regularCadPer100g": 0.88,
         "historicalLowCadPer100g": 0.31,
-        "savingsPct": 68,
-        "radarTag": "HISTORIC LOW",
-        "flyerItemName": "tomates Pastene | Pastene tomatoes",
+        "savingsPct": 25,
+        "radarTag": "HOT DEAL",
+        "flyerItemName": "aubergines ou tomates Heirloom | eggplants or Heirloom tomatoes",
         "onFlyer": true
       }
     },
@@ -301,14 +301,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 1.57,
-        "cadPerPackage": 1.33,
+        "cadPer100g": 1.99,
+        "cadPerPackage": 1.69,
         "regularCadPer100g": 1.99,
         "historicalLowCadPer100g": 1.47,
-        "savingsPct": 21,
-        "radarTag": "FLYER DEAL",
-        "flyerItemName": "sardines Cedar | Cedar sardines",
-        "onFlyer": true
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "pork_loin_lean": {
@@ -326,13 +326,13 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.88,
-        "cadPerPackage": 8.8,
+        "cadPer100g": 0.66,
+        "cadPerPackage": 6.6,
         "regularCadPer100g": 1.1,
         "historicalLowCadPer100g": 0.29,
-        "savingsPct": 20,
-        "radarTag": "FLYER DEAL",
-        "flyerItemName": "porc haché maigre",
+        "savingsPct": 40,
+        "radarTag": "HOT DEAL",
+        "flyerItemName": "côtelettes de porc frais désossées | fresh boneless pork loin chops, econo pack",
         "onFlyer": true
       }
     },
@@ -357,8 +357,8 @@
         "historicalLowCadPer100g": 0.44,
         "savingsPct": 0,
         "radarTag": "REGULAR",
-        "flyerItemName": "ÉPAULE DE PORC PICNIC | PICNIC PORK SHOULDER, ECONO PACK",
-        "onFlyer": true
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "chicken_breast": {
@@ -376,14 +376,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 1.07,
-        "cadPerPackage": 10.7,
-        "regularCadPer100g": 2.03,
+        "cadPer100g": 1.98,
+        "cadPerPackage": 19.8,
+        "regularCadPer100g": 1.98,
         "historicalLowCadPer100g": 1.07,
-        "savingsPct": 47,
-        "radarTag": "HISTORIC LOW",
-        "flyerItemName": "poitrines de poulet frais désossées | fresh boneless chicken breasts",
-        "onFlyer": true
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "white_beans_cnd": {
@@ -401,14 +401,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.26,
-        "cadPerPackage": 0.88,
+        "cadPer100g": 0.5,
+        "cadPerPackage": 1.7,
         "regularCadPer100g": 0.5,
         "historicalLowCadPer100g": 0.25,
-        "savingsPct": 48,
-        "radarTag": "HOT DEAL",
-        "flyerItemName": "LÉGUMINEUSES SÈCHES CEDAR | CEDAR LEGUMES",
-        "onFlyer": true
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "diced_tomatoes": {
@@ -426,14 +426,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.29,
-        "cadPerPackage": 2.31,
+        "cadPer100g": 0.25,
+        "cadPerPackage": 1.99,
         "regularCadPer100g": 0.25,
         "historicalLowCadPer100g": 0.22,
         "savingsPct": 0,
         "radarTag": "REGULAR",
-        "flyerItemName": "COULIS DE TOMATES PRIMO | PRIMO STRAINED TOMATOES",
-        "onFlyer": true
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "rice_dry": {
@@ -451,13 +451,13 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.29,
-        "cadPerPackage": 5.8,
-        "regularCadPer100g": 0.31,
+        "cadPer100g": 0.2,
+        "cadPerPackage": 4.0,
+        "regularCadPer100g": 0.3,
         "historicalLowCadPer100g": 0.15,
-        "savingsPct": 6,
-        "radarTag": "FLYER DEAL",
-        "flyerItemName": "riz basmati Phoenicia | Phoenicia basmati rice",
+        "savingsPct": 33,
+        "radarTag": "HOT DEAL",
+        "flyerItemName": "riz à grains longs Cedar | Cedar long grain rice",
         "onFlyer": true
       }
     },
@@ -476,14 +476,14 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.13,
-        "cadPerPackage": 1.17,
+        "cadPer100g": 0.28,
+        "cadPerPackage": 2.52,
         "regularCadPer100g": 0.28,
         "historicalLowCadPer100g": 0.13,
-        "savingsPct": 54,
-        "radarTag": "HISTORIC LOW",
-        "flyerItemName": "CHOU VERT OU RUTABAGA | GREEN CABBAGE OR RUTABAGA",
-        "onFlyer": true
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": null,
+        "onFlyer": false
       }
     },
     "cucumber": {
@@ -501,13 +501,13 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 1.0,
-        "cadPerPackage": 3.5,
+        "cadPer100g": 0.5,
+        "cadPerPackage": 1.75,
         "regularCadPer100g": 0.57,
         "historicalLowCadPer100g": 0.33,
-        "savingsPct": 0,
-        "radarTag": "REGULAR",
-        "flyerItemName": "mini concombres | baby cucumbers",
+        "savingsPct": 12,
+        "radarTag": "FLYER DEAL",
+        "flyerItemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
         "onFlyer": true
       }
     },
@@ -526,13 +526,13 @@
       "requiresThaw": false,
       "pantryDefault": false,
       "price": {
-        "cadPer100g": 0.07,
-        "cadPerPackage": 0.63,
+        "cadPer100g": 0.5,
+        "cadPerPackage": 4.54,
         "regularCadPer100g": 0.28,
         "historicalLowCadPer100g": 0.06,
-        "savingsPct": 75,
-        "radarTag": "HOT DEAL",
-        "flyerItemName": "carottes ou oignons jaunes | carrots or yellow onions",
+        "savingsPct": 0,
+        "radarTag": "REGULAR",
+        "flyerItemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
         "onFlyer": true
       }
     },
@@ -736,7 +736,7 @@
     ]
   },
   "mealTemplates": {
-    "weeklyTheme": "St-Laurent Pantry Saver Week — Smoky Paprika & Fresh Tomato Zest (Super C flyer highlights: ÉPAULE DE PORC PICNIC | PICNIC PORK SHOULDER, ECONO PACK, pilons de poulet frais | fresh chicken drumsticks, thon pâle Clover Leaf | Clover Leaf tuna)",
+    "weeklyTheme": "St-Laurent Pantry Saver Week — Smoky Paprika & Fresh Tomato Zest (Super C flyer highlights: côtelettes de porc frais désossées | fresh boneless pork loin chops, econo pack, CUISSES DE POULET FRAIS AVEC DOS | FRESH CHICKEN LEGS WITH BACK, thon pâle Clover Leaf | Clover Leaf tuna)",
     "produceRotationNote": "Balance crisp cabbage crunch with grated carrot and cool cucumber.",
     "fruitRotationNote": "Keep frozen mixed berries ready for quick morning thawing and banana for energy.",
     "meals": [
@@ -867,426 +867,426 @@
   "weeklyFlyerCatalog": {
     "Maxi": [
       {
-        "name": "YOGOURT GREC LIBERTÉ, 4X100 G",
-        "category": "Dairy/Eggs",
-        "priceCad": 3.5,
-        "priceText": "$3.50",
-        "validTo": "2026-12-16"
-      },
-      {
         "name": "SANDWICHS OU BOUCHÉES AUX ŒUFS À DÉJEUNER SCHNEIDERS | BREAKFAST SANDWICHES OR EGG BITES, 204-288 G",
         "category": "Dairy/Eggs",
         "priceCad": 5.5,
         "priceText": "$5.50",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "THON OU AROMATISÉ CLOVER LEAF 85-170 G OU PURÉE DE POMMES SANS NOM® 620 ML | TUNA OR APPLE SAUCE",
+        "name": "BLANCS D'OEUFS PC MENU BLEU RÉFRIGÉRÉ | EGG WHITES, 1 kg",
+        "category": "Dairy/Eggs",
+        "priceCad": 8.0,
+        "priceText": "$8.00",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "THON CLOVER LEAF, 85-170 G OU PURÉE DE POMMES SANS NOM®, 620 ML | TUNA OR APPLE SAUCE",
         "category": "Meat",
         "priceCad": 1.5,
         "priceText": "$1.50",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "PILONS DE POULET",
+        "name": "TOFU SOYKEI | TOFU, 400 G",
         "category": "Meat",
-        "priceCad": 2.44,
-        "priceText": "$2.44 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 2.5,
+        "priceText": "$2.50",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "TREMPETTE OU HUMMUS 200/227 G OU BOUCHÉES NAAN 200 G PC MD OU TOFU UNISOYA 454 G | DIP, HUMMUS NAAN ",
+        "name": "LÉGUMES PC, 350-750 G OU FILETS DE POISSON PRISE DU JOUR, 350 G",
         "category": "Meat",
         "priceCad": 3.0,
         "priceText": "$3.00",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "SURIMI, 227 G OU CREVETTES CRUES 51-70/LB OU CUITES 61-90/LB SEAQUEST, 160 G, SAUMON ARC-EN-CIEL FUM",
+        "name": "TOFU UNISOYA | TOFU, 454 G",
         "category": "Meat",
-        "priceCad": 3.5,
-        "priceText": "$3.50",
-        "validTo": "2026-12-16"
+        "priceCad": 3.0,
+        "priceText": "$3.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "PORC HACHÉ MI-MAIGRE | MEDIUM GROUND PORK",
+        "name": "SURIMI, 227 G OU CREVETTES CRUES, 51-70/LB OU CUITES, 61-90/LB, 160 G SEAQUEST® OU SAUMON ARC-EN-CIE",
         "category": "Meat",
-        "priceCad": 4.49,
-        "priceText": "$4.49 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 3.78,
+        "priceText": "$3.78",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "BŒUF HACHÉ MAIGRE FORMAT CLUB",
+        "name": "SALADE DE THON RIO MARE | TUNA SALAD, 160 G",
         "category": "Meat",
-        "priceCad": 4.97,
-        "priceText": "$4.97 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 4.0,
+        "priceText": "$4.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "hauts de cuisses de poulet, frais, désossés sans peau | chicken thighs, fresh, boneless, skinless, c",
+        "name": "POITRINES DE POULET",
         "category": "Meat",
-        "priceCad": 5.99,
-        "priceText": "$5.99 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 4.99,
+        "priceText": "$4.99 /lb",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "FILETS DE POISSON SEAQUEST®, 400 G OU SAUMON COHO FUMÉ NANUK, 85 G SURGELÉS | FISH FILLETS OR SMOKED",
+        "name": "BOEUF À FONDUE CHINOISE ROYAL, vendu en paquet de 3x250 g",
         "category": "Meat",
-        "priceCad": 7.5,
-        "priceText": "$7.50",
-        "validTo": "2026-12-16"
+        "priceCad": 5.97,
+        "priceText": "Revient à $5.97 l'unité",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "LANIÈRES DE POULET 8 MORCEAUX | CHICKEN TENDERS 8 PIECES",
+        "name": "BOEUF ET PORC HACHÉ FORMAT CLUB | LEAN GROUND BEEF AND PORK CLUB SIZE",
+        "category": "Meat",
+        "priceCad": 6.99,
+        "priceText": "$6.99 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "FLANC DE PORC DÉSOSSÉ, DÉCOUENNÉ | BONELESS SKINLESS PORK BELLY",
+        "category": "Meat",
+        "priceCad": 7.88,
+        "priceText": "$7.88 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "CONTRE-FILET DE BŒUF DÉSOSSÉ",
+        "category": "Meat",
+        "priceCad": 8.75,
+        "priceText": "$8.75 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "FILET DE SAUMON DE L'ATLANTIQUE OU STEELHEAD",
+        "category": "Meat",
+        "priceCad": 8.88,
+        "priceText": "$8.88 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "PILONS OU HAUTS DE CUISSE DE POULET MAPLE LEAF PRIME, FRAIS | CHICKEN DRUMSTICKS OR THIGHS, FRESH, 8",
         "category": "Meat",
         "priceCad": 9.0,
-        "priceText": "$9.00 +tx",
-        "validTo": "2026-12-16"
+        "priceText": "$9.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "CÔTES DE DOS DE PORC BÂTON ROUGE, LOU'S OU MONTANA'S | ENTIÈREMENT CUITES PORK BACK RIBS, 585-650 g",
+        "name": "DARNES DE THON | YELLOW FIN TUNA STEAK, 284 G",
         "category": "Meat",
-        "priceCad": 10.99,
-        "priceText": "$10.99",
-        "validTo": "2026-12-16"
+        "priceCad": 10.0,
+        "priceText": "$10.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "POULET DE RÔTISSERIE ENTIER ENTIÈREMENT CUIT PC | FULLY COOKED WHOLE ROTISSERIE CHICKEN, 800 G",
+        "name": "MORCEAUX DE SAUMON DE L'ATLANTIQUE FRAIS | ATLANTIC SALMON TRIMS FRESH, 300 G",
         "category": "Meat",
-        "priceCad": 11.0,
-        "priceText": "$11.00 +tx",
-        "validTo": "2026-12-16"
+        "priceCad": 10.0,
+        "priceText": "$10.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "RÔTI DE BAS DE PALETTE DE BOEUF | BEEF BONELESS BOTTOM BLADE",
+        "name": "LANIÈRES OU BOUCHÉES DE POULET OU CHARCUTERIE TRANCHÉE PC | CHICKEN STRIPS, BITES OR SLICED DELI MEA",
         "category": "Meat",
-        "priceCad": 13.99,
-        "priceText": "$13.99 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 12.0,
+        "priceText": "$12.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "POULET FRIT PC | FRIED CHICKEN, 9 MORCEAUX/PIECES",
+        "name": "DARNE DE SAUMON DE L'ATLANTIQUE | ALANTIC SALMON STEAK, 350 G",
         "category": "Meat",
-        "priceCad": 15.0,
-        "priceText": "$15.00 +tx",
-        "validTo": "2026-12-16"
+        "priceCad": 13.0,
+        "priceText": "$13.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "PÂTE DE TOMATE UNICO, 156 ML OU FÈVES CLARK, 398 ML",
+        "name": "RÔTÌ DE LONGE DE PORC ASSAISONNÉ PC | SEASONED PORK LOIN ROAST, 730/900 g",
+        "category": "Meat",
+        "priceCad": 14.0,
+        "priceText": "$14.00",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "FILET MIGNON DE BOEUF",
+        "category": "Meat",
+        "priceCad": 14.88,
+        "priceText": "$14.88 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "FILET DE SAUMON COHO | COHO SALMON FILLET, 445 G",
+        "category": "Meat",
+        "priceCad": 18.0,
+        "priceText": "$18.00",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "RIZ VITE & BON BEN'S ORIGINAL, 132 G OU PURÉE DE POMMES DE TERRE IDAHOAN, 113 G | RICE OR MASHED POT",
         "category": "Pantry/Canned",
         "priceCad": 1.0,
         "priceText": "$1.00",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "RIZ BASMATI NO. 817 ELEPHANT BRAND",
+        "name": "FÈVES GERMÉES | BEAN SPROUTS, 370 g",
         "category": "Pantry/Canned",
-        "priceCad": 12.98,
-        "priceText": "$12.98",
-        "validTo": "2026-12-16"
+        "priceCad": 2.88,
+        "priceText": "$2.88",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "LÉGUMINEUSES, 540 ML OU TOMATES, 796 ML UNICO",
-        "category": "Produce",
-        "priceCad": 1.33,
-        "priceText": "$1.33",
-        "validTo": "2026-12-16"
+        "name": "LAIT DE POULE À L'AVOINE EARTH'S OWN | OAT NOG, 946 ML",
+        "category": "Pantry/Canned",
+        "priceCad": 3.49,
+        "priceText": "$3.49",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "CONCOMBRES ANGLAIS | ENGLISH CUCUMBERS",
-        "category": "Produce",
-        "priceCad": 1.99,
-        "priceText": "$1.99",
-        "validTo": "2026-12-16"
+        "name": "BOISSON D'AVOINE OATLY | OAT DRINK, 946 ML-1 L",
+        "category": "Pantry/Canned",
+        "priceCad": 6.0,
+        "priceText": "$6.00",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "MINI CONCOMBRES DÉLICES DU MARCHÉ, 6 UN.",
-        "category": "Produce",
-        "priceCad": 1.99,
-        "priceText": "$1.99",
-        "validTo": "2026-12-16"
+        "name": "RIZ THAÏ AU JASMIN JASMINE GOLD, 8 kg",
+        "category": "Pantry/Canned",
+        "priceCad": 12.99,
+        "priceText": "$12.99",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "POMMES DE TERRE RUSSET DÉLICES DU MARCHÉ, SAC DE 10 LB",
-        "category": "Produce",
-        "priceCad": 1.99,
-        "priceText": "$1.99",
-        "validTo": "2026-12-16"
+        "name": "RIZ MR. GOUDAS | RICE, 8 KG",
+        "category": "Pantry/Canned",
+        "priceCad": 13.99,
+        "priceText": "$13.99",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "POMMES SWEETANGO OU CIDER GROVE PC | SWEETANGO OR CIDER GROVE APPLES",
+        "name": "CHOU VERT | GREEN CABBAGE",
         "category": "Produce",
-        "priceCad": 2.0,
-        "priceText": "$2.00 /lb",
-        "validTo": "2026-12-16"
+        "priceCad": 0.75,
+        "priceText": "$0.75 /lb",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "CAROTTES OU OIGNONS JAUNES DÉLICES DU MARCHÉMC | CARROTS OR YELLOW ONIONS, SAC DE 3 LB",
+        "name": "CAROTTES OU OIGNONS JAUNES DÉLICES DU MARCHÉ | SAC DE 3 LB",
         "category": "Produce",
-        "priceCad": 2.49,
-        "priceText": "$2.49",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "COURONNE DE BROCOLI | BROCCOLI CROWNS",
-        "category": "Produce",
-        "priceCad": 2.49,
-        "priceText": "$2.49",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "GROS OEUFS BLANCS SANS NOM® CATÉGORIE A, 12 UN.",
-        "category": "Produce",
-        "priceCad": 2.99,
-        "priceText": "$2.99",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "TOMATES RAISINS DÉLICES DU MARCHÉ | GRAPE TOMATOES, 283 G",
-        "category": "Produce",
-        "priceCad": 3.99,
-        "priceText": "$3.99",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "POMMES DE TERRE RÔTIES, PILÉES OU FRITES MAMZELLS | ROASTED, MASHED OR FRENCH FRIED POTATOES, SAC DE",
-        "category": "Produce",
-        "priceCad": 4.5,
-        "priceText": "$4.50",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "TOMATES EN GRAPPES BALANCIA PC | TOMATOES ON THE VINE, 454 G",
-        "category": "Produce",
-        "priceCad": 5.0,
-        "priceText": "$5.00",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "CHOU-FLEUR | CAULIFLOWER",
-        "category": "Produce",
-        "priceCad": 5.99,
-        "priceText": "$5.99",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "POIVRONS DOUX DÉLICES DU MARCHÉ | SWEET PEPPERS, 3 un.",
-        "category": "Produce",
-        "priceCad": 5.99,
-        "priceText": "$5.99",
-        "validTo": "2026-12-16"
+        "priceCad": 0.99,
+        "priceText": "Prix Membre* $0.99",
+        "validTo": "2026-12-23"
       }
     ],
     "Super C": [
       {
-        "name": "yogourt grec Oîkos Danone | Danone Oîkos greek yogurt",
+        "name": "yogourt grec Irresistible | Irrésistible greek yogurt",
         "category": "Dairy/Eggs",
-        "priceCad": 6.47,
-        "priceText": "$6.47",
-        "validTo": "2026-12-16"
+        "priceCad": 4.99,
+        "priceText": "$4.99",
+        "validTo": "2026-12-23"
       },
       {
         "name": "thon pâle Clover Leaf | Clover Leaf tuna",
         "category": "Meat",
         "priceCad": 1.69,
         "priceText": "$1.69",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "Sunrise tofu",
+        "name": "CUISSES DE POULET FRAIS AVEC DOS | FRESH CHICKEN LEGS WITH BACK",
         "category": "Meat",
-        "priceCad": 1.99,
-        "priceText": "$1.99",
-        "validTo": "2026-12-16"
+        "priceCad": 1.85,
+        "priceText": "$1.85 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "dinde Butterball ou Irrésistible | Butterball or Irrésistible frozen turkey",
+        "category": "Meat",
+        "priceCad": 2.44,
+        "priceText": "$2.44 /lb - 5.38$/kg",
+        "validTo": "2026-12-23"
       },
       {
         "name": "jarrets de porc | frozen pork hocks",
         "category": "Meat",
         "priceCad": 2.59,
-        "priceText": "$2.59 /lb",
-        "validTo": "2026-12-16"
+        "priceText": "$2.59 /lb - 5.71$/kg",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "ÉPAULE DE PORC PICNIC | PICNIC PORK SHOULDER, ECONO PACK",
+        "name": "côtelettes de porc frais désossées | fresh boneless pork loin chops, econo pack",
+        "category": "Meat",
+        "priceCad": 2.99,
+        "priceText": "$2.99 /lb - 6.59$/kg",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "jarrets de porc frais | fresh pork shanks,",
+        "category": "Meat",
+        "priceCad": 2.99,
+        "priceText": "$2.99 /lb",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "CUISSE DE POULET AVEC DOS HALAL | HALAL CHICKEN THIGH WITH BACK",
         "category": "Meat",
         "priceCad": 3.49,
-        "priceText": "$3.49 /lb - 7.69$/kg",
-        "validTo": "2026-12-16"
+        "priceText": "$3.49 /lb",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "pilons de poulet frais | fresh chicken drumsticks",
+        "name": "côtes de flanc de porc frais | fresh pork side, econo pack",
         "category": "Meat",
-        "priceCad": 3.79,
-        "priceText": "$3.79 /lb",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "porc haché maigre",
-        "category": "Meat",
-        "priceCad": 3.99,
-        "priceText": "$3.99 /lb",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "saumon steelhead fumé Dom | Dom smoked steelhead salmon",
-        "category": "Meat",
-        "priceCad": 3.99,
-        "priceText": "$3.99",
-        "validTo": "2026-12-16"
+        "priceCad": 3.49,
+        "priceText": "$3.49 /lb",
+        "validTo": "2026-12-23"
       },
       {
         "name": "tartinade de saumon fumé Irrésistible | Irrésistible smoked salmon spread",
         "category": "Meat",
         "priceCad": 3.99,
         "priceText": "$3.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "poitrines de poulet frais désossées | fresh boneless chicken breasts",
+        "name": "hauts de cuisse de poulet sans peau | boneless chicken thighs",
         "category": "Meat",
-        "priceCad": 4.86,
-        "priceText": "$4.86 /lb",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "FILETS DE POISSON ASSAISONNÉS BLUE WATER | BLUE WATER SEASONED FISH FILLETS",
-        "category": "Meat",
-        "priceCad": 4.99,
-        "priceText": "$4.99",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "poitrines de poulet désossées halal | fresh boneless halal chicken breasts",
-        "category": "Meat",
-        "priceCad": 5.86,
-        "priceText": "$5.86 /lb",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "côtelettes de porc frais | fresh pork chops, econo pack",
-        "category": "Meat",
-        "priceCad": 5.99,
-        "priceText": "$5.99 /lb",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "lanières de poitrine de poulet Irrésistible | Irresistible chicken breast strips",
-        "category": "Meat",
-        "priceCad": 5.99,
-        "priceText": "$5.99",
-        "validTo": "2026-12-16"
+        "priceCad": 6.99,
+        "priceText": "$6.99 /lb",
+        "validTo": "2026-12-23"
       },
       {
         "name": "porc, poulet ou veau pour fondue Selection | selection pork, chicken or veal for fondue",
         "category": "Meat",
-        "priceCad": 6.77,
-        "priceText": "$6.77",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "tofu Unisoya | Unisoya tofu",
-        "category": "Meat",
         "priceCad": 6.99,
         "priceText": "$6.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "filet de porc Irrésistible | Irrésistible pork tenderloin",
+        "name": "pâté au poulet St-Hubert | St-Hubert chicken pot pie",
         "category": "Meat",
         "priceCad": 7.99,
         "priceText": "$7.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "filet de saumon Atlantique ou Coho frais | fresh Atlantic or Coho salmon fillet",
+        "name": "boeuf haché maigre | lean ground beef",
         "category": "Meat",
-        "priceCad": 9.85,
-        "priceText": "$9.85",
-        "validTo": "2026-12-16"
+        "priceCad": 8.99,
+        "priceText": "$8.99 /lb",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "bavette de boeuf Irrésistible | Irrésistible beef flap meat",
+        "name": "ailes de poulet Selection | Selection chicken wings",
         "category": "Meat",
         "priceCad": 9.99,
         "priceText": "$9.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "lanières de boeuf ou de poulet | beef or chicken strips, econo pack",
+        "name": "lanières de bœuf ou de poulet | beef or chicken strips",
         "category": "Meat",
         "priceCad": 9.99,
-        "priceText": "$9.99 /lb - 22.02$/kg",
-        "validTo": "2026-12-16"
+        "priceText": "$9.99 /lb",
+        "validTo": "2026-12-23"
       },
       {
         "name": "saumon Atlantique fumé Irrésistible | Irrésistible frozen smoked Atlantic salmon",
         "category": "Meat",
         "priceCad": 9.99,
         "priceText": "$9.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
         "name": "saumon coho fumé Nanuk | Nanuk frozen smoked coho salmon",
         "category": "Meat",
         "priceCad": 9.99,
         "priceText": "$9.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "côtes de dos de porc cuites St-Hubert | St-Hubert cooked pork back ribs",
+        "name": "cubes de boeuf à ragoût | beef stew cubes",
         "category": "Meat",
-        "priceCad": 14.99,
-        "priceText": "$14.99",
-        "validTo": "2026-12-16"
+        "priceCad": 11.99,
+        "priceText": "$11.99 /lb - 26.43$/kg",
+        "validTo": "2026-12-23"
       },
       {
-        "name": "ailes de poulet Pinty's | Pinty's chicken wings",
+        "name": "saumon steelhead fumé Dom | Dom smoked steelhead salmon",
         "category": "Meat",
-        "priceCad": 15.99,
-        "priceText": "$15.99",
-        "validTo": "2026-12-16"
+        "priceCad": 11.99,
+        "priceText": "$11.99",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "queues de boeuf tranchées surgelées | frozen beef oxtails",
+        "category": "Meat",
+        "priceCad": 13.99,
+        "priceText": "$13.99",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "bifteck ou rôti de filet mignon | mignon beef tenderloin steak or roast",
+        "category": "Meat",
+        "priceCad": 16.88,
+        "priceText": "$16.88 /lb - 37.21$/kg",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "filets de poisson Poêlée Sélecte High Liner | High Liner Pan-Sear Selects fish fillets",
+        "category": "Meat",
+        "priceCad": 16.99,
+        "priceText": "$16.99",
+        "validTo": "2026-12-23"
       },
       {
         "name": "saumon coho fumé à froid Irrésistible | Irrsésistible frozen cold smoked coho salmon",
         "category": "Meat",
         "priceCad": 19.99,
         "priceText": "$19.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
         "name": "saumon à poké Irrésistible | Irrésistible frozen salmon poke",
         "category": "Meat",
         "priceCad": 19.99,
         "priceText": "$19.99",
-        "validTo": "2026-12-16"
+        "validTo": "2026-12-23"
       },
       {
-        "name": "pâte de tomates Selection | Selection tomato paste",
+        "name": "riz à grains longs Cedar | Cedar long grain rice",
         "category": "Pantry/Canned",
-        "priceCad": 1.25,
-        "priceText": "$1.25",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "boisson d'avoine réfrigérée Earth's Own",
-        "category": "Pantry/Canned",
-        "priceCad": 3.99,
-        "priceText": "$3.99",
-        "validTo": "2026-12-16"
-      },
-      {
-        "name": "riz Bistro Express Ben's Original | Ben's Original Bistro Express rice",
-        "category": "Pantry/Canned",
-        "priceCad": 5.0,
-        "priceText": "2/ $5.00 ou 2.50$ l'unité",
-        "validTo": "2026-12-16"
+        "priceCad": 7.99,
+        "priceText": "$7.99",
+        "validTo": "2026-12-23"
       },
       {
         "name": "riz basmati Phoenicia | Phoenicia basmati rice",
         "category": "Pantry/Canned",
-        "priceCad": 12.99,
-        "priceText": "$12.99",
-        "validTo": "2026-12-16"
+        "priceCad": 14.99,
+        "priceText": "$14.99",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
+        "category": "Produce",
+        "priceCad": 1.98,
+        "priceText": "$1.98",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "poireaux en rondelles ou carottes coupées pelées | leeks or peeled baby-cut carrots",
+        "category": "Produce",
+        "priceCad": 1.99,
+        "priceText": "$1.99",
+        "validTo": "2026-12-23"
+      },
+      {
+        "name": "sauce tomate Selection | Selection tomato sauce",
+        "category": "Produce",
+        "priceCad": 1.99,
+        "priceText": "$1.99",
+        "validTo": "2026-12-23"
       }
     ]
   }
