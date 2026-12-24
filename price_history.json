@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "windowWeeks": 52,
-  "updatedAt": "2026-12-17T18:07:41Z",
+  "updatedAt": "2026-12-24T19:18:22Z",
   "byPostalCode": {
     "H1W": {
       "pork_shoulder": [
@@ -90,6 +90,20 @@
           "cadPer100g": 1.1001,
           "itemName": "POITRINES DE POULET",
           "subcategory": "chicken"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 2.3333,
+          "itemName": "RÔTI DE POITRINE DE POULET MARCANGELO | CHICKEN BREAST ROAST, 600 G",
+          "subcategory": "chicken"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 1.5366,
+          "itemName": "poitrines de poulet frais désossées | boneless fresh chicken breasts, econo pack",
+          "subcategory": "chicken"
         }
       ],
       "tuna_water": [
@@ -169,6 +183,13 @@
           "cadPer100g": 0.9941,
           "itemName": "thon pâle Clover Leaf | Clover Leaf tuna",
           "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.9941,
+          "itemName": "thon pâle Clover Leaf | Clover Leaf tuna",
+          "subcategory": "canned_fish"
         }
       ],
       "rice_dry": [
@@ -234,6 +255,20 @@
           "cadPer100g": 0.1998,
           "itemName": "riz à grains longs Cedar | Cedar long grain rice",
           "subcategory": "rice"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.215,
+          "itemName": "RIZ À SUSHI À GRAINS MOYENS ROOSTER | SUSHI RICE, 2,27 kg",
+          "subcategory": "rice"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.1998,
+          "itemName": "RIZ CEDAR | CEDAR RICE",
+          "subcategory": "rice"
         }
       ],
       "cabbage": [
@@ -276,6 +311,13 @@
           "observedAt": "2026-12-17",
           "store": "Maxi",
           "cadPer100g": 0.1653,
+          "itemName": "CHOU VERT | GREEN CABBAGE",
+          "subcategory": "cabbage"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.075,
           "itemName": "CHOU VERT | GREEN CABBAGE",
           "subcategory": "cabbage"
         }
@@ -342,6 +384,20 @@
           "store": "Super C",
           "cadPer100g": 0.4987,
           "itemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
+          "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.5686,
+          "itemName": "CONCOMBRES ANGLAIS | ENGLISH CUCUMBERS",
+          "subcategory": "cucumbers"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.2771,
+          "itemName": "concombre sans pépins | seedless cucumber",
           "subcategory": "cucumbers"
         }
       ],
@@ -429,6 +485,20 @@
           "cadPer100g": 0.6592,
           "itemName": "aubergines ou tomates Heirloom | eggplants or Heirloom tomatoes",
           "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 4.6667,
+          "itemName": "TOMATES CERISES ROUGES OU MIXTES DEMERS | RED OR MIXED CHERRY TOMATOES",
+          "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.5445,
+          "itemName": "tomates rouges en grappe ou Heirloom | cluster or Heirloom tomatoes",
+          "subcategory": "tomatoes"
         }
       ],
       "carrots": [
@@ -508,6 +578,13 @@
           "cadPer100g": 0.4987,
           "itemName": "MINI CONCOMBRES OU CAROTTES NANTAISES DOUCES | BABY CUCUMBERS OR NANTES CARROTS",
           "subcategory": "carrots"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.5794,
+          "itemName": "CAROTTES COUPÉES PELÉES | PEELED BABY CARROTS",
+          "subcategory": "carrots"
         }
       ],
       "white_beans_cnd": [
@@ -565,6 +642,20 @@
           "store": "Maxi",
           "cadPer100g": 0.7784,
           "itemName": "FÈVES GERMÉES | BEAN SPROUTS, 370 g",
+          "subcategory": "white_beans"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.3074,
+          "itemName": "LÉGUMINEUSES, 540 ML OU TOMATES UNICO, 796 ML | BEANS OR TOMATOES",
+          "subcategory": "white_beans"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.5502,
+          "itemName": "légumineuses sèches Cedar | Cedar Dries Legumes",
           "subcategory": "white_beans"
         }
       ],
@@ -638,6 +729,20 @@
           "cadPer100g": 0.6592,
           "itemName": "côtelettes de porc frais désossées | fresh boneless pork loin chops, econo pack",
           "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.4299,
+          "itemName": "DEMI-LONGE DE PORC",
+          "subcategory": "pork"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.6592,
+          "itemName": "RÔTI DE LONGE DE PORC BOUT DE CÔTES | PORK LOIN ROAST, RIB END",
+          "subcategory": "pork"
         }
       ],
       "potatoes_raw": [
@@ -710,6 +815,20 @@
           "cadPer100g": 0.088,
           "itemName": "pommes de terre | Russet potatoes",
           "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 0.088,
+          "itemName": "POMMES DE TERRE ROUGES, JAUNES OU RUSSET DÉLICES DU MARCHÉ MC, SAC DE 10 LB",
+          "subcategory": "potatoes"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.088,
+          "itemName": "pommes de terre Russet | Russet potatoes",
+          "subcategory": "potatoes"
         }
       ],
       "diced_tomatoes": [
@@ -746,6 +865,13 @@
           "store": "Super C",
           "cadPer100g": 0.2926,
           "itemName": "COULIS DE TOMATES PRIMO | PRIMO STRAINED TOMATOES",
+          "subcategory": "tomatoes"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Super C",
+          "cadPer100g": 0.3338,
+          "itemName": "coulis de tomates Primo | Primo strained tomatoes",
           "subcategory": "tomatoes"
         }
       ],
@@ -822,6 +948,13 @@
           "store": "Super C",
           "cadPer100g": 1.575,
           "itemName": "sardines Cedar | Cedar sardines",
+          "subcategory": "canned_fish"
+        },
+        {
+          "observedAt": "2026-12-24",
+          "store": "Maxi",
+          "cadPer100g": 1.1294,
+          "itemName": "THON OCEAN'S, 85-170 G, LÉGUMES GÉANT VERT OU POIS LESIEUR, 341-398 ML OU SARDINES GOLD SEAL, 125 G",
           "subcategory": "canned_fish"
         }
       ]
